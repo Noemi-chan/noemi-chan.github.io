@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T19:17:27.828Z",
+  "updatedAt": "2026-11-29T00:55:00.790Z",
   "monthKey": "2026-11",
-  "lastPolledAt": 1795893426015,
+  "lastPolledAt": 1795897597178,
   "topTrack": {
     "name": "Final Reckoning - Sacrifice Teaser - Bonus Track",
     "artist": "Max Aruj, Alfie Godfrey",
@@ -1375,7 +1375,7 @@
     "16ckvh75PRhSKz7PkmCwpf": {
       "name": "銀翼のアレジアンス -blade of truth-",
       "artist": "アンティーカ",
-      "count": 7
+      "count": 8
     },
     "5N5WcSciZ3I8QRRczhJzbZ": {
       "name": "るんっ♪てぃてぃー！",
@@ -2180,7 +2180,7 @@
     "7B4d74sMtb3RX2b4bGpfwz": {
       "name": "Sprechchor",
       "artist": "Roselia",
-      "count": 3
+      "count": 4
     },
     "59xCavGEluLVjluGIvLD6K": {
       "name": "WATER BLUE NEW WORLD",
@@ -2396,6 +2396,11 @@
       "name": "うちゅうのふしぎ",
       "artist": "夢限大みゅーたいぷ",
       "count": 1
+    },
+    "0TmLHwDO3swo0rwv2kLyB6": {
+      "name": "Biome - Minecraft Parody",
+      "artist": "Brad Knauber",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -2529,7 +2534,7 @@
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 247
+      "count": 248
     },
     "0K05TDnN7xPwIHDOwD2YYs": {
       "name": "Mili",
@@ -2601,7 +2606,7 @@
     },
     "6NpkNdWFWIvQpS1GLvdQrY": {
       "name": "アンティーカ",
-      "count": 80
+      "count": 81
     },
     "7jLw5HDBwa5H8khQmZMr4S": {
       "name": "郭神琳(CV:星守紗凪)",
@@ -3465,6 +3470,10 @@
     },
     "0wxxGaOimpL4nk3lpC0WGy": {
       "name": "Superdou",
+      "count": 1
+    },
+    "52E3dmrC8tdwOC9PUUNCg6": {
+      "name": "Brad Knauber",
       "count": 1
     }
   }
