@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-04T22:52:44.489Z",
+  "updatedAt": "2026-12-05T03:57:54.344Z",
   "monthKey": "2026-12",
-  "lastPolledAt": 1796424686995,
+  "lastPolledAt": 1796442861598,
   "topTrack": {
     "name": "Final Reckoning - Sacrifice Teaser - Bonus Track",
     "artist": "Max Aruj, Alfie Godfrey",
     "albumArt": "https://i.scdn.co/image/ab67616d0000b273a84fb6f3c0f83f87f1335a15",
     "url": "https://open.spotify.com/track/5G35RrUNW28GBCHfVBe9CZ",
-    "playCount": 0
+    "playCount": 1
   },
   "topArtist": {
     "name": "Roselia",
     "image": "https://i.scdn.co/image/ab6761610000e5eb6be675ed6fc9435165e120ca",
     "url": "https://open.spotify.com/artist/1bljHdc9g7V7ZLkYuf4yfy",
     "genres": [],
-    "playCount": 6
+    "playCount": 10
   },
   "trackPlayCounts": {
     "3znfvELPxknjHKgk5zOLtN": {
@@ -351,6 +351,256 @@
       "name": "みゅーたんとミュータント",
       "artist": "夢限大みゅーたいぷ",
       "count": 1
+    },
+    "22eHRqbCHzY8iP9C4FJiRa": {
+      "name": "Day Dream",
+      "artist": "NTE10AM",
+      "count": 1
+    },
+    "0iIcuwia47B5bzjVpyUwyI": {
+      "name": "Drive (From F1® The Movie)",
+      "artist": "Ed Sheeran, F1 The Album",
+      "count": 1
+    },
+    "2afnAxLonvpNTTrITbHyD5": {
+      "name": "－HEROIC ADVENT－",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "5G35RrUNW28GBCHfVBe9CZ": {
+      "name": "Final Reckoning - Sacrifice Teaser - Bonus Track",
+      "artist": "Max Aruj, Alfie Godfrey",
+      "count": 1
+    },
+    "5uFJdtfMv3gzC0V1iNF8pJ": {
+      "name": "DIVE！",
+      "artist": "優木せつ菜 (CV.楠木ともり)",
+      "count": 1
+    },
+    "61Faxn9e21mgi1UFP5C4AB": {
+      "name": "Kudaranai ya",
+      "artist": "コメティック",
+      "count": 1
+    },
+    "66JWJ7mOd9b44FPM515HrX": {
+      "name": "THE SECRET NiGHT",
+      "artist": "DiverDiva",
+      "count": 1
+    },
+    "2jPYsHFanS1lrfJngoUx3s": {
+      "name": "HOLLOW",
+      "artist": "Execution Day",
+      "count": 1
+    },
+    "4HyMI0Vd5hv1LLrkWDhszY": {
+      "name": "Unsung Heroes",
+      "artist": "アンティーカ",
+      "count": 1
+    },
+    "3XOV9u7TYqfmDWYRqoMfoc": {
+      "name": "繚乱！ビクトリーロード",
+      "artist": "Nijigasaki High School Idol Club",
+      "count": 1
+    },
+    "4w1kRlzCTYQKXKXX2UULcK": {
+      "name": "The Only Heaven You'll Know",
+      "artist": "Caskets",
+      "count": 1
+    },
+    "4VwhDHPgNVr0xoDB0ZyDyG": {
+      "name": "ピコっと！パピっと！！ガルパ☆ピコ！！！",
+      "artist": "戸山香澄(CV:愛美), 美竹 蘭(CV:佐倉綾音), 丸山 彩(CV:前島亜美), 湊 友希那(CV:相羽あいな), 弦巻こころ(CV:伊藤美来)",
+      "count": 1
+    },
+    "39AxmTMwXJldD5se2EJWnH": {
+      "name": "どんがらがっしゃん",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "5x3ExaxnOVA4SwjLBYm6wX": {
+      "name": "V.I.P MONSTER",
+      "artist": "RAISE A SUILEN",
+      "count": 1
+    },
+    "4vqYo5KzaCDgEarkNnaex5": {
+      "name": "八月のif",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "0ZsgN4zeAqdHaYTDJdcXJZ": {
+      "name": "Heavy Is the Dew",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "2fHByeuosUhSryrMXjQJhY": {
+      "name": "運命のFilament",
+      "artist": "白井夢結(CV:夏吉ゆうこ)",
+      "count": 1
+    },
+    "5vcQssUaCMTHTFKQXuTITt": {
+      "name": "BRAVE JEWEL",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "2W99f2JxL6d2myh7nKAJKg": {
+      "name": "Ave Mujica",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "4ASq7X4whuOi22olYMRnAw": {
+      "name": "Wreath of Brave",
+      "artist": "Morfonica",
+      "count": 1
+    },
+    "1cwpxTBmnJrN7Qj1UAvB4x": {
+      "name": "Rain then Rainbow",
+      "artist": "安月名莉子",
+      "count": 1
+    },
+    "2LoXQxf8uj3nRCNZMbmvxr": {
+      "name": "overtuRe",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "6e2ouMRqwr7bYvKrDBTfmD": {
+      "name": "Mujikaku A Priori",
+      "artist": "コメティック",
+      "count": 1
+    },
+    "4Gb3ms7QExqgEo4IdAehqF": {
+      "name": "うちゅうのふしぎ",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "5mf36hAmjpnCsCDAH3KgTO": {
+      "name": "O Strings, My Strings",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "618sNpgK4RGCaqF3s5eP1C": {
+      "name": "カーネーションの咲く日に",
+      "artist": "millsage",
+      "count": 1
+    },
+    "3xATvhSPkMADsyeQm1kjfX": {
+      "name": "僕らの走ってきた道は…",
+      "artist": "Aqours",
+      "count": 1
+    },
+    "4Jl3syKPuB2YFZZhsSeniv": {
+      "name": "Eastbound & Down",
+      "artist": "WSTR",
+      "count": 1
+    },
+    "2Pc3uQU2zILsSvr2orD82o": {
+      "name": "Kaiten Screw!!!",
+      "artist": "KARUT",
+      "count": 1
+    },
+    "0VWWojVxx5JF7QVwg6EMiV": {
+      "name": "メモワール・アンタクト",
+      "artist": "幽谷霧子 (CV.結名美月)",
+      "count": 1
+    },
+    "4r1TBgEfkmH4hbSoZ2GaUT": {
+      "name": "Just You and I - Japanese ver.",
+      "artist": "Tacitly",
+      "count": 1
+    },
+    "19ESOEBS7YYJsPOwHmsgTT": {
+      "name": "Do You Know How To Love Me",
+      "artist": "Henry Young, Ashley Alisha",
+      "count": 1
+    },
+    "4BBwxAA4Ww0CRstH2epx41": {
+      "name": "Euphoria",
+      "artist": "Andora, WaMi",
+      "count": 1
+    },
+    "6YDtl7oTbmqwhAeMpf9oOq": {
+      "name": "Analogy",
+      "artist": "彩音",
+      "count": 1
+    },
+    "4tT95PXtSH6lPzaSNWiJhu": {
+      "name": "When the Morning Glory Falls",
+      "artist": "TUYU",
+      "count": 1
+    },
+    "6vYCGBkuvGF0DLQ7NWlQLm": {
+      "name": "Eulogy",
+      "artist": "First and Forever",
+      "count": 1
+    },
+    "0KbxDQoJBg40hvg34xPuxW": {
+      "name": "マハラジャンボリー (104期Ver.)",
+      "artist": "みらくらぱーく!",
+      "count": 1
+    },
+    "7zuSfLULYc31XRPBwv5GMB": {
+      "name": "Ode to Liberty",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "18CVZSCf490INSs7AmeQ2a": {
+      "name": "迷路日々",
+      "artist": "MyGO!!!!!",
+      "count": 1
+    },
+    "6ehbDGFDROegSRlXhIoJhp": {
+      "name": "There's Nothing Holdin' Me Back",
+      "artist": "The Gospel Youth",
+      "count": 1
+    },
+    "3kZfj41VWiKhD36LSLIEec": {
+      "name": "Sugarvine (Dubstep Arrange) - English Cover",
+      "artist": "JubyPhonic",
+      "count": 1
+    },
+    "0g1Pa3zCIkmUwRqSo9yqH2": {
+      "name": "If I Can Stop One Heart From Breaking (instrumental ver.)",
+      "artist": "Chewie Melodies, Pealeaf",
+      "count": 1
+    },
+    "0QXsOCM6d0uQ6WqWH23KKo": {
+      "name": "Re:birth day (instrumental)",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "6s9s4nySDJVfetQrPkpZot": {
+      "name": "Sonorous",
+      "artist": "Morfonica",
+      "count": 1
+    },
+    "24fIQnkpmhXorJRJXxjbbG": {
+      "name": "Link to the FUTURE (104期Ver.)",
+      "artist": "スリーズブーケ, DOLLCHESTRA, みらくらぱーく!",
+      "count": 1
+    },
+    "40naHpGJBr1C148Tgvg88J": {
+      "name": "Catch the Summer (夏拏)",
+      "artist": "Shirayuki Hina",
+      "count": 1
+    },
+    "7eeuJS8GJeKJKfSPomUIWb": {
+      "name": "A Song Of Romance - from EP \"神の名を\"",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "5D3zXLF52fYYMbmqT3lY4J": {
+      "name": "Happy Happy Party!",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "5cGTr7yx9wo6NkgQV4eqdW": {
+      "name": "Trapped in the past",
+      "artist": "TUYU",
+      "count": 1
+    },
+    "304zLZAJFOviWv2zSFoaVg": {
+      "name": "Thought Crime",
+      "artist": "Rachie",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -360,7 +610,7 @@
     },
     "2XIbOWDT5vZPW7jNyzdfcK": {
       "name": "Caskets",
-      "count": 2
+      "count": 3
     },
     "2ZLkrrjhoAzlDuxGZJSWB2": {
       "name": "TELLE",
@@ -368,7 +618,7 @@
     },
     "2YvlK6lKiKVjXxsjvNbnqg": {
       "name": "HOYO-MiX",
-      "count": 6
+      "count": 9
     },
     "3ao3jf5d70Tf4fPh2bnXVl": {
       "name": "We The Kings",
@@ -396,7 +646,7 @@
     },
     "6NpkNdWFWIvQpS1GLvdQrY": {
       "name": "アンティーカ",
-      "count": 2
+      "count": 3
     },
     "1eyGtJBOiRGtvXAEhQHpBS": {
       "name": "Smooth McGroove",
@@ -404,7 +654,7 @@
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 6
+      "count": 10
     },
     "1Ffb6ejR6Fe5IamqA5oRUF": {
       "name": "Bring Me The Horizon",
@@ -448,11 +698,11 @@
     },
     "12BquJvJVg8XFRB3M90MmJ": {
       "name": "Morfonica",
-      "count": 1
+      "count": 3
     },
     "5BKIH2Kwc6LbetG04Boai7": {
       "name": "Ave Mujica",
-      "count": 3
+      "count": 5
     },
     "40oxjbVm3kdeyJEiGsKrmd": {
       "name": "HoneyWorks",
@@ -464,7 +714,7 @@
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 31
+      "count": 33
     },
     "3SNFK5uJ7eOBLqjtFTcPB9": {
       "name": "安達(CV:鬼頭明里)",
@@ -476,7 +726,7 @@
     },
     "6zxQda06WxXX8GmCeYstwV": {
       "name": "Aqours",
-      "count": 3
+      "count": 4
     },
     "3O0kLS5sLZ41XZRxjBKmLF": {
       "name": "Konomi Suzuki",
@@ -492,7 +742,7 @@
     },
     "2RVXnU56kIClg1UbAW9ehz": {
       "name": "KARUT",
-      "count": 1
+      "count": 2
     },
     "6vwjIs0tbIiseJMR3pqwiL": {
       "name": "Beartooth",
@@ -536,7 +786,7 @@
     },
     "2XzrQN7hxZibYdVEbl0nO6": {
       "name": "Poppin'Party",
-      "count": 1
+      "count": 3
     },
     "5nGIFgo0shDenQYSE0Sn7c": {
       "name": "Evanescence",
@@ -544,15 +794,15 @@
     },
     "2SW5wli9uAsYHQnezGESFB": {
       "name": "Rachie",
-      "count": 1
+      "count": 2
     },
     "7BFfb40nQrs3xKRMGK1GrC": {
       "name": "Henry Young",
-      "count": 1
+      "count": 2
     },
     "63P6hjn73jNbnEFT0gKWKk": {
       "name": "Ashley Alisha",
-      "count": 1
+      "count": 2
     },
     "4nhgAvJhMQMK4pVA1xVuew": {
       "name": "Yoshino Nanjo",
@@ -564,7 +814,7 @@
     },
     "4CS5ASqHbFf9YKjlkkd2cN": {
       "name": "優木せつ菜 (CV.楠木ともり)",
-      "count": 1
+      "count": 2
     },
     "5bAFl5UIKoCUr4A6090lR7": {
       "name": "Saint Snow",
@@ -572,7 +822,7 @@
     },
     "6L7wKf6aQv6A3OpiuMITqM": {
       "name": "スリーズブーケ",
-      "count": 1
+      "count": 2
     },
     "3WfJ1OtrWI7RViX9DMyEGy": {
       "name": "Mayday Parade",
@@ -592,7 +842,7 @@
     },
     "5o5tkWvWYdyyAKhNr8vlMq": {
       "name": "MyGO!!!!!",
-      "count": 1
+      "count": 2
     },
     "6MDME20pz9RveH9rEXvrOM": {
       "name": "Clean Bandit",
@@ -612,6 +862,134 @@
     },
     "6M4HRvHCFBOWlPW3Tn2Oqh": {
       "name": "DOLLCHESTRA",
+      "count": 2
+    },
+    "6cnMOkdJ13TeD0z4kNLP6n": {
+      "name": "NTE10AM",
+      "count": 1
+    },
+    "6eUKZXaKkcviH0Ku9w2n3V": {
+      "name": "Ed Sheeran",
+      "count": 1
+    },
+    "3aly4xJOy3LVznzvRIvFYC": {
+      "name": "F1 The Album",
+      "count": 1
+    },
+    "7HXs8gSW7QhamzsxMqwU3j": {
+      "name": "Max Aruj",
+      "count": 1
+    },
+    "2EWj1EZDbZyvQK6X6owDsP": {
+      "name": "Alfie Godfrey",
+      "count": 1
+    },
+    "48UrAAuut2mSFi2k9KmV1c": {
+      "name": "コメティック",
+      "count": 2
+    },
+    "0PyKHNnxTNPQDA4Ow7jRnd": {
+      "name": "DiverDiva",
+      "count": 1
+    },
+    "3f3CYDS0i8Z0Egxp9gwD1Z": {
+      "name": "Execution Day",
+      "count": 1
+    },
+    "6xWuh7ypIYMh9BhqfHtQN1": {
+      "name": "Nijigasaki High School Idol Club",
+      "count": 1
+    },
+    "4qqHB9SmuXrOopifD0YzMa": {
+      "name": "戸山香澄(CV:愛美)",
+      "count": 1
+    },
+    "1I1n83hJ3xoQcf1YUmxOis": {
+      "name": "美竹 蘭(CV:佐倉綾音)",
+      "count": 1
+    },
+    "4yvuKmdw1adgH4GC6d5tJ9": {
+      "name": "丸山 彩(CV:前島亜美)",
+      "count": 1
+    },
+    "5tb5Ya8txUfxvU3USDffwT": {
+      "name": "湊 友希那(CV:相羽あいな)",
+      "count": 1
+    },
+    "7p71sCKDBWLEJT8qTFHhSk": {
+      "name": "弦巻こころ(CV:伊藤美来)",
+      "count": 1
+    },
+    "6zPsF3A9PvZ4s0NG6z76up": {
+      "name": "RAISE A SUILEN",
+      "count": 1
+    },
+    "5vIveF4PTVZwgynLZmtkqw": {
+      "name": "白井夢結(CV:夏吉ゆうこ)",
+      "count": 1
+    },
+    "7ChJuYuw9pM8MqaZOAmvHX": {
+      "name": "安月名莉子",
+      "count": 1
+    },
+    "7cBKwPovugxX15beVkPZGA": {
+      "name": "millsage",
+      "count": 1
+    },
+    "0ofhRkasSdhp6LUs7tFcF7": {
+      "name": "WSTR",
+      "count": 1
+    },
+    "2cqPrv4nO5puTb0WBGaso3": {
+      "name": "幽谷霧子 (CV.結名美月)",
+      "count": 1
+    },
+    "4GRe7C0gN8fvHg1pWRpbBd": {
+      "name": "Tacitly",
+      "count": 1
+    },
+    "65UVZimR43krwnW1JaScHi": {
+      "name": "Andora",
+      "count": 1
+    },
+    "6c0bV9hFYijaaGnG8n43O4": {
+      "name": "WaMi",
+      "count": 1
+    },
+    "18ept9gCH3chL1S16u5CSQ": {
+      "name": "彩音",
+      "count": 1
+    },
+    "0PHf0oiic0xAnCrRuLTtHl": {
+      "name": "TUYU",
+      "count": 2
+    },
+    "4yoepOpyKCDc3xDj0fX21r": {
+      "name": "First and Forever",
+      "count": 1
+    },
+    "3he8Hc0WxcVbpLzFpRsnO4": {
+      "name": "みらくらぱーく!",
+      "count": 2
+    },
+    "5EWAtvRDy8I6sSYlMjD6g0": {
+      "name": "The Gospel Youth",
+      "count": 1
+    },
+    "3YkgOH8w0F49DIP1l9NDC2": {
+      "name": "JubyPhonic",
+      "count": 1
+    },
+    "2dbjQX4XbIMrb5kayolqSZ": {
+      "name": "Chewie Melodies",
+      "count": 1
+    },
+    "0KA6hGOfI1cXBiRikEXwoa": {
+      "name": "Pealeaf",
+      "count": 1
+    },
+    "5Rn9nehXFL1tpFFB2SOw0C": {
+      "name": "Shirayuki Hina",
       "count": 1
     }
   }
