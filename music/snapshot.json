@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T12:55:01.343Z",
+  "updatedAt": "2026-12-05T21:01:28.992Z",
   "monthKey": "2026-12",
-  "lastPolledAt": 1796475269516,
+  "lastPolledAt": 1796503767765,
   "topTrack": {
     "name": "Final Reckoning - Sacrifice Teaser - Bonus Track",
     "artist": "Max Aruj, Alfie Godfrey",
@@ -14,7 +14,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb6be675ed6fc9435165e120ca",
     "url": "https://open.spotify.com/artist/1bljHdc9g7V7ZLkYuf4yfy",
     "genres": [],
-    "playCount": 14
+    "playCount": 18
   },
   "trackPlayCounts": {
     "3znfvELPxknjHKgk5zOLtN": {
@@ -55,7 +55,7 @@
     "0lgiIwUU7Y10uXfKkgXdjk": {
       "name": "In Bloom",
       "artist": "Neck Deep",
-      "count": 1
+      "count": 2
     },
     "16ckvh75PRhSKz7PkmCwpf": {
       "name": "銀翼のアレジアンス -blade of truth-",
@@ -95,12 +95,12 @@
     "0NprZDshsGmCRKzbupTJnr": {
       "name": "Argent Arrows Resplendent",
       "artist": "HOYO-MiX",
-      "count": 1
+      "count": 2
     },
     "34pfgcl8vgLvlPIXSkeSWt": {
       "name": "ANEMONE",
       "artist": "常闇トワ",
-      "count": 1
+      "count": 2
     },
     "4H0h0dLqZl6mR4Lt4vdIXx": {
       "name": "Sonorous",
@@ -626,6 +626,241 @@
       "name": "壱雫空",
       "artist": "MyGO!!!!!",
       "count": 1
+    },
+    "1EGKoUUvsxhcAb0WXjFSNJ": {
+      "name": "ガランドFlash",
+      "artist": "DOLLCHESTRA",
+      "count": 1
+    },
+    "6rtgV9S15N9tuCwJR7wJNY": {
+      "name": "潜在表明",
+      "artist": "MyGO!!!!!",
+      "count": 1
+    },
+    "07dsyRP72k5SoudhrrP1nt": {
+      "name": "I'll Make It Right",
+      "artist": "Epic Score",
+      "count": 1
+    },
+    "1gGbdllxQWqNOTnjKtacj9": {
+      "name": "Embraced by the Flame",
+      "artist": "UNDEAD CORPORATION DOUJIN WORKS",
+      "count": 1
+    },
+    "6MtEzxuKMIDEXcKoUGJjy1": {
+      "name": "顔",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "2EXMoOCIHbhnLzDg5gZZ4U": {
+      "name": "DIVINE",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "4vQxoBgjkODJbFyzOdYLfw": {
+      "name": "Iron Lotus",
+      "artist": "Mili",
+      "count": 1
+    },
+    "4infqaVs9eVgjSaY4HdMwr": {
+      "name": "コハク",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "6Z8J1wZFilJmJ7vsBuAARY": {
+      "name": "R",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "6NZgEzFC6VR8CKCNbhnTCH": {
+      "name": "Never Looking Back",
+      "artist": "ダイワスカーレット (CV. 木村千咲), グラスワンダー (CV. 前田玲奈), テイエムオペラオー (CV. 徳井青空), ナリタブライアン (CV. 衣川里佳), シンボリルドルフ (CV. 田所あずさ), エアグルーヴ (CV. 青木瑠璃子), マヤノトップガン (CV. 星谷美緒), ミホノブルボン (CV. 長谷川育美)",
+      "count": 1
+    },
+    "2JcDzgcWVqOtGGl9bE66r4": {
+      "name": "OUTSIDER RODEO",
+      "artist": "RAISE A SUILEN",
+      "count": 1
+    },
+    "6ZTMwdB4WIjrbphjQGUAV4": {
+      "name": "Here, the world!",
+      "artist": "sumimi",
+      "count": 1
+    },
+    "1ZTni1JBrvpa6TaipvQ8ZW": {
+      "name": "Through The Night",
+      "artist": "Alohaii, Yuuka Bear",
+      "count": 1
+    },
+    "4Mudg5HCSIhNyjN8Rg08gM": {
+      "name": "ふたつの月 ~Deep Into The Forest~",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "6tNk1tjuv4s7yiN4xjELdS": {
+      "name": "Symbol I : △",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "7B4d74sMtb3RX2b4bGpfwz": {
+      "name": "Sprechchor",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "4qbaQKSfKezCOdMUu9FOXS": {
+      "name": "Just You and I",
+      "artist": "Tacitly",
+      "count": 1
+    },
+    "5dp3vri4d2JjeBsGriLFyW": {
+      "name": "IMAWA IINDAYO - Cover",
+      "artist": "Kotoha",
+      "count": 1
+    },
+    "1iKjPM2YygFxUqjUakAI4n": {
+      "name": "Can't Kick Up The Roots",
+      "artist": "Neck Deep",
+      "count": 1
+    },
+    "5JJcEhn73YFF1O3KqFdgrb": {
+      "name": "キズナミュージック♪",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "6SKZeTl2Qrw9SrpQ5FVyVv": {
+      "name": "R·I·O·T",
+      "artist": "RAISE A SUILEN",
+      "count": 1
+    },
+    "69Fm2YuD3usLPD0RvK71Oo": {
+      "name": "メリトクラシー",
+      "artist": "ローレライ（歌：水上スイ）",
+      "count": 1
+    },
+    "7sppMR5Ag87PFaGFdzgq1m": {
+      "name": "Lemonade",
+      "artist": "ミア・テイラー (CV.内田 秀)",
+      "count": 1
+    },
+    "50palGbYA85jbX8y79aqRK": {
+      "name": "ムリムリ進化論",
+      "artist": "NANAOAKARI",
+      "count": 1
+    },
+    "2C7DrdqoU4U7Wc0vZRVi21": {
+      "name": "ぼなぺてぃーと▽S",
+      "artist": "ブレンド・A",
+      "count": 1
+    },
+    "041siMojdJFkeX5YCZL6Fi": {
+      "name": "Ode to Liberty (Bayan Version)",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "7IZXTbPCnF4PJzsVIx4huE": {
+      "name": "Everything Goes On",
+      "artist": "AARCADE, Victoria Kwan",
+      "count": 1
+    },
+    "4IX6QvjOI62tyHigVsTUlv": {
+      "name": "Have Faith In Me",
+      "artist": "A Day To Remember",
+      "count": 1
+    },
+    "6trvO6Cyl8G7HmAz9p9XgR": {
+      "name": "Fallout",
+      "artist": "Lorne Balfe",
+      "count": 1
+    },
+    "2Y4PQVDUuIB2LQ2w7OhraJ": {
+      "name": "Triumph on the Ice",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "4Iwamr24yU9cp36moCsnLn": {
+      "name": "hectopascal",
+      "artist": "小糸 侑(CV:高田憂希), 七海燈子(CV:寿 美菜子)",
+      "count": 1
+    },
+    "4SqIMK3ILlAsC4FkVgC4Lf": {
+      "name": "Serpents",
+      "artist": "Neck Deep",
+      "count": 1
+    },
+    "7c7Mi8PKULCCvhWkpgyM2t": {
+      "name": "Daylight -デイライト-",
+      "artist": "Morfonica",
+      "count": 1
+    },
+    "2JoqtXeVgy7gZP0fgCoUth": {
+      "name": "Awful Ever After",
+      "artist": "Hot Milk",
+      "count": 1
+    },
+    "3uXz1lgsibXdWQ05wc2P6f": {
+      "name": "競宴Red×Violet",
+      "artist": "Roselia, Afterglow",
+      "count": 1
+    },
+    "7Iuh4MrwLBU1fIM3uWExKW": {
+      "name": "Denshi Toujou!",
+      "artist": "KARUT",
+      "count": 1
+    },
+    "0nD62ke95NJvAI8chsRjRg": {
+      "name": "City of Tears",
+      "artist": "Christopher Larkin, Amelia Jones",
+      "count": 1
+    },
+    "4blpKVkTvNgEWIlwKWMceR": {
+      "name": "なんどだって約束！",
+      "artist": "Aqours",
+      "count": 1
+    },
+    "1v6FImr8Ebpd5j2ZanEphC": {
+      "name": "dual existence<TVsize>",
+      "artist": "fripSide",
+      "count": 1
+    },
+    "2sdXeSyXeOIFzx1A6A0d4U": {
+      "name": "Hopes And Dreams",
+      "artist": "Toby Fox",
+      "count": 1
+    },
+    "5TpXNMoNyHiQADfECSfSBD": {
+      "name": "Just a Sunny Day for You",
+      "artist": "Rachie",
+      "count": 1
+    },
+    "2wxM9YSND02Cni4aMFIHPu": {
+      "name": "ときめきエクスペリエンス！ - Roselia ver.",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "5zz4jsVaX3OPx4ZK5kaaBa": {
+      "name": "超惑星Xへの旅",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "3jizBdzPFS3ElexhMnuviI": {
+      "name": "Morose Dreamer",
+      "artist": "Mitsukiyo",
+      "count": 1
+    },
+    "2JcQF1cSeyFx34F8ItVTRN": {
+      "name": "Motion Sickness",
+      "artist": "Neck Deep",
+      "count": 1
+    },
+    "6P1bG5AN1C1s7oTIF5nSm3": {
+      "name": "最強☆ソング",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "0kgXakO9GnycldN5sGScwZ": {
+      "name": "A Song Of Romance Pt.2",
+      "artist": "Ave Mujica",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -643,7 +878,7 @@
     },
     "2YvlK6lKiKVjXxsjvNbnqg": {
       "name": "HOYO-MiX",
-      "count": 14
+      "count": 17
     },
     "3ao3jf5d70Tf4fPh2bnXVl": {
       "name": "We The Kings",
@@ -667,7 +902,7 @@
     },
     "2TM0qnbJH4QPhGMCdPt7fH": {
       "name": "Neck Deep",
-      "count": 3
+      "count": 7
     },
     "6NpkNdWFWIvQpS1GLvdQrY": {
       "name": "アンティーカ",
@@ -679,7 +914,7 @@
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 14
+      "count": 18
     },
     "1Ffb6ejR6Fe5IamqA5oRUF": {
       "name": "Bring Me The Horizon",
@@ -719,15 +954,15 @@
     },
     "0XZGQi9wNsE1z9L0AWhC82": {
       "name": "常闇トワ",
-      "count": 1
+      "count": 2
     },
     "12BquJvJVg8XFRB3M90MmJ": {
       "name": "Morfonica",
-      "count": 3
+      "count": 4
     },
     "5BKIH2Kwc6LbetG04Boai7": {
       "name": "Ave Mujica",
-      "count": 7
+      "count": 12
     },
     "40oxjbVm3kdeyJEiGsKrmd": {
       "name": "HoneyWorks",
@@ -739,7 +974,7 @@
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 33
+      "count": 35
     },
     "3SNFK5uJ7eOBLqjtFTcPB9": {
       "name": "安達(CV:鬼頭明里)",
@@ -751,7 +986,7 @@
     },
     "6zxQda06WxXX8GmCeYstwV": {
       "name": "Aqours",
-      "count": 7
+      "count": 8
     },
     "3O0kLS5sLZ41XZRxjBKmLF": {
       "name": "Konomi Suzuki",
@@ -767,7 +1002,7 @@
     },
     "2RVXnU56kIClg1UbAW9ehz": {
       "name": "KARUT",
-      "count": 3
+      "count": 4
     },
     "6vwjIs0tbIiseJMR3pqwiL": {
       "name": "Beartooth",
@@ -811,7 +1046,7 @@
     },
     "2XzrQN7hxZibYdVEbl0nO6": {
       "name": "Poppin'Party",
-      "count": 4
+      "count": 6
     },
     "5nGIFgo0shDenQYSE0Sn7c": {
       "name": "Evanescence",
@@ -819,7 +1054,7 @@
     },
     "2SW5wli9uAsYHQnezGESFB": {
       "name": "Rachie",
-      "count": 3
+      "count": 4
     },
     "7BFfb40nQrs3xKRMGK1GrC": {
       "name": "Henry Young",
@@ -867,7 +1102,7 @@
     },
     "5o5tkWvWYdyyAKhNr8vlMq": {
       "name": "MyGO!!!!!",
-      "count": 4
+      "count": 5
     },
     "6MDME20pz9RveH9rEXvrOM": {
       "name": "Clean Bandit",
@@ -887,7 +1122,7 @@
     },
     "6M4HRvHCFBOWlPW3Tn2Oqh": {
       "name": "DOLLCHESTRA",
-      "count": 2
+      "count": 3
     },
     "6cnMOkdJ13TeD0z4kNLP6n": {
       "name": "NTE10AM",
@@ -947,7 +1182,7 @@
     },
     "6zPsF3A9PvZ4s0NG6z76up": {
       "name": "RAISE A SUILEN",
-      "count": 1
+      "count": 3
     },
     "5vIveF4PTVZwgynLZmtkqw": {
       "name": "白井夢結(CV:夏吉ゆうこ)",
@@ -971,7 +1206,7 @@
     },
     "4GRe7C0gN8fvHg1pWRpbBd": {
       "name": "Tacitly",
-      "count": 1
+      "count": 2
     },
     "65UVZimR43krwnW1JaScHi": {
       "name": "Andora",
@@ -1023,6 +1258,130 @@
     },
     "1koutXdSFq2PHqtxSWj9tK": {
       "name": "Hot Milk",
+      "count": 2
+    },
+    "4Kyb02r7dR3H1PH7pYkb8X": {
+      "name": "Epic Score",
+      "count": 1
+    },
+    "5NETkMPykaG8ngC1VcubSX": {
+      "name": "UNDEAD CORPORATION DOUJIN WORKS",
+      "count": 1
+    },
+    "0K05TDnN7xPwIHDOwD2YYs": {
+      "name": "Mili",
+      "count": 1
+    },
+    "0yaxRS7sYtdmwpNIyA1UuR": {
+      "name": "ダイワスカーレット (CV. 木村千咲)",
+      "count": 1
+    },
+    "613a940AwltjxfJv9vqBgG": {
+      "name": "グラスワンダー (CV. 前田玲奈)",
+      "count": 1
+    },
+    "0HmlG1tmStQxv3UhMNUpXP": {
+      "name": "テイエムオペラオー (CV. 徳井青空)",
+      "count": 1
+    },
+    "68SOpX4lz1qAQoQsyvKvXO": {
+      "name": "ナリタブライアン (CV. 衣川里佳)",
+      "count": 1
+    },
+    "2ElPdL2qFLO3Apwz0deRWO": {
+      "name": "シンボリルドルフ (CV. 田所あずさ)",
+      "count": 1
+    },
+    "5nKLtpb9d7l5i097fKZYnO": {
+      "name": "エアグルーヴ (CV. 青木瑠璃子)",
+      "count": 1
+    },
+    "6Qi7KuRGCkHX22OAEFq3vn": {
+      "name": "マヤノトップガン (CV. 星谷美緒)",
+      "count": 1
+    },
+    "4640XyVEeNXwxenpk8Ilmt": {
+      "name": "ミホノブルボン (CV. 長谷川育美)",
+      "count": 1
+    },
+    "1mcQmE9C1mtNXk1i0qrPdA": {
+      "name": "sumimi",
+      "count": 1
+    },
+    "3kNWENaTd7pb0xFqNuq7Sc": {
+      "name": "Alohaii",
+      "count": 1
+    },
+    "59Mrjc0zATvjSZ0mLsmphn": {
+      "name": "Yuuka Bear",
+      "count": 1
+    },
+    "76pJHTMyTukyWJNR6yRrZS": {
+      "name": "Kotoha",
+      "count": 1
+    },
+    "2ScjBZKTBFqJ5Rj9lgo0e8": {
+      "name": "ローレライ（歌：水上スイ）",
+      "count": 1
+    },
+    "54hnRUYsDChS7pkIRHiz5P": {
+      "name": "ミア・テイラー (CV.内田 秀)",
+      "count": 1
+    },
+    "06jSjpC81wzjoUoE61Fhdn": {
+      "name": "NANAOAKARI",
+      "count": 1
+    },
+    "1djn2nFD39MVfBAYV3S7M2": {
+      "name": "ブレンド・A",
+      "count": 1
+    },
+    "7FcsmP4uqRlBKh2Y7Q9kd0": {
+      "name": "AARCADE",
+      "count": 1
+    },
+    "5nMHOJgAzU0zLB2YAfOWgx": {
+      "name": "Victoria Kwan",
+      "count": 1
+    },
+    "4NiJW4q9ichVqL1aUsgGAN": {
+      "name": "A Day To Remember",
+      "count": 1
+    },
+    "6dU7gPN2BhEPfO5QHLt7es": {
+      "name": "Lorne Balfe",
+      "count": 1
+    },
+    "1DJHntdu7NoSc8rd4b7GcT": {
+      "name": "小糸 侑(CV:高田憂希)",
+      "count": 1
+    },
+    "6qUczxgk62pVNKkA04wAcp": {
+      "name": "七海燈子(CV:寿 美菜子)",
+      "count": 1
+    },
+    "4Gahj9N72kVKOBZbKMu0OI": {
+      "name": "Afterglow",
+      "count": 1
+    },
+    "13kMpt8IdcHcdxPLcJrgU2": {
+      "name": "Christopher Larkin",
+      "count": 1
+    },
+    "1S8s6zVDemTvwoVUs80IE4": {
+      "name": "Amelia Jones",
+      "count": 1
+    },
+    "7ucOhItVkxNqunNLo8AkzN": {
+      "name": "fripSide",
+      "count": 1
+    },
+    "57DlMWmbVIf2ssJ8QBpBau": {
+      "name": "Toby Fox",
+      "count": 1
+    },
+    "0cdpFI2dZC34peIkjI1rLs": {
+      "name": "Mitsukiyo",
       "count": 1
     }
   }
