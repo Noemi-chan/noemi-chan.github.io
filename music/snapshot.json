@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T11:28:25.835Z",
+  "updatedAt": "2026-12-08T22:46:52.159Z",
   "monthKey": "2026-12",
-  "lastPolledAt": 1796729120754,
+  "lastPolledAt": 1796769807863,
   "topTrack": {
     "name": "TearJerker",
     "artist": "夢限大みゅーたいぷ",
@@ -14,7 +14,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb12ebaaa0623389e5dc7d8b3c",
     "url": "https://open.spotify.com/artist/2EzWYxIHqUD1RWBOuSjxtK",
     "genres": [],
-    "playCount": 47
+    "playCount": 49
   },
   "trackPlayCounts": {
     "3znfvELPxknjHKgk5zOLtN": {
@@ -40,7 +40,7 @@
     "64ATI38dSy6g4g2bJrTtEU": {
       "name": "始まりの季節",
       "artist": "Junpei Fujita",
-      "count": 1
+      "count": 2
     },
     "4wZcKcvGmPDbSazHXFw6ex": {
       "name": "Stellar Stream",
@@ -155,7 +155,7 @@
     "02xwA3Ej9NPetftp9V7VZ3": {
       "name": "好きだから。",
       "artist": "『ユイカ』",
-      "count": 2
+      "count": 3
     },
     "404bfT8cVTOCHw2fvGhZNU": {
       "name": "Step by Step",
@@ -170,7 +170,7 @@
     "4Xgono4pmRbojXlCIYh8or": {
       "name": "Riptide",
       "artist": "Beartooth",
-      "count": 2
+      "count": 3
     },
     "1IV4KjKmVgk3tn1Ffnbtuh": {
       "name": "The Grand Delusion",
@@ -210,12 +210,12 @@
     "5g77lgmRMa3qIErrc6Qg8H": {
       "name": "Last Actress",
       "artist": "Kotoha Tanaka (CV: Risa Taneda), Momoko Suou (CV: Keiko Watanabe), Konomi Baba (CV: Minami Takahashi), Mizuki Makabe (CV: Rika Abe), Tsumugi Shiraishi (CV: Saki Minami)",
-      "count": 3
+      "count": 4
     },
     "3rWUlpvT1IRxDmtbOnhw9D": {
       "name": "心の羽よ君へ飛んでけ！",
       "artist": "Aqours",
-      "count": 2
+      "count": 3
     },
     "7F87yYJEP2pjlcnwsDU3Am": {
       "name": "Roly-Poly Adventure",
@@ -255,7 +255,7 @@
     "5AUgGQ6WIJTGNClxBiip6D": {
       "name": "天下トーイツA to Z☆",
       "artist": "Pastel*Palettes",
-      "count": 3
+      "count": 4
     },
     "51o3HaQuKwmcHEWWKvCTMm": {
       "name": "LIKE IT！LOVE IT！",
@@ -290,7 +290,7 @@
     "23lV0aX1uhNpvkNF8uk1ow": {
       "name": "アイドル (Cover)",
       "artist": "Pastel*Palettes",
-      "count": 3
+      "count": 4
     },
     "78a4aiFsQ0N649oXfekqIL": {
       "name": "Queendom",
@@ -425,7 +425,7 @@
     "4vqYo5KzaCDgEarkNnaex5": {
       "name": "八月のif",
       "artist": "Poppin'Party",
-      "count": 4
+      "count": 5
     },
     "0ZsgN4zeAqdHaYTDJdcXJZ": {
       "name": "Heavy Is the Dew",
@@ -450,7 +450,7 @@
     "4ASq7X4whuOi22olYMRnAw": {
       "name": "Wreath of Brave",
       "artist": "Morfonica",
-      "count": 5
+      "count": 6
     },
     "1cwpxTBmnJrN7Qj1UAvB4x": {
       "name": "Rain then Rainbow",
@@ -465,7 +465,7 @@
     "6e2ouMRqwr7bYvKrDBTfmD": {
       "name": "Mujikaku A Priori",
       "artist": "コメティック",
-      "count": 3
+      "count": 4
     },
     "4Gb3ms7QExqgEo4IdAehqF": {
       "name": "うちゅうのふしぎ",
@@ -475,7 +475,7 @@
     "5mf36hAmjpnCsCDAH3KgTO": {
       "name": "O Strings, My Strings",
       "artist": "HOYO-MiX",
-      "count": 3
+      "count": 4
     },
     "618sNpgK4RGCaqF3s5eP1C": {
       "name": "カーネーションの咲く日に",
@@ -625,7 +625,7 @@
     "1U9DXW2cBhCju3l0OWK1i6": {
       "name": "壱雫空",
       "artist": "MyGO!!!!!",
-      "count": 1
+      "count": 2
     },
     "1EGKoUUvsxhcAb0WXjFSNJ": {
       "name": "ガランドFlash",
@@ -675,7 +675,7 @@
     "6NZgEzFC6VR8CKCNbhnTCH": {
       "name": "Never Looking Back",
       "artist": "ダイワスカーレット (CV. 木村千咲), グラスワンダー (CV. 前田玲奈), テイエムオペラオー (CV. 徳井青空), ナリタブライアン (CV. 衣川里佳), シンボリルドルフ (CV. 田所あずさ), エアグルーヴ (CV. 青木瑠璃子), マヤノトップガン (CV. 星谷美緒), ミホノブルボン (CV. 長谷川育美)",
-      "count": 1
+      "count": 2
     },
     "2JcDzgcWVqOtGGl9bE66r4": {
       "name": "OUTSIDER RODEO",
@@ -725,7 +725,7 @@
     "5JJcEhn73YFF1O3KqFdgrb": {
       "name": "キズナミュージック♪",
       "artist": "Poppin'Party",
-      "count": 1
+      "count": 2
     },
     "6SKZeTl2Qrw9SrpQ5FVyVv": {
       "name": "R·I·O·T",
@@ -765,7 +765,7 @@
     "4IX6QvjOI62tyHigVsTUlv": {
       "name": "Have Faith In Me",
       "artist": "A Day To Remember",
-      "count": 2
+      "count": 3
     },
     "6trvO6Cyl8G7HmAz9p9XgR": {
       "name": "Fallout",
@@ -780,7 +780,7 @@
     "4Iwamr24yU9cp36moCsnLn": {
       "name": "hectopascal",
       "artist": "小糸 侑(CV:高田憂希), 七海燈子(CV:寿 美菜子)",
-      "count": 2
+      "count": 3
     },
     "4SqIMK3ILlAsC4FkVgC4Lf": {
       "name": "Serpents",
@@ -810,7 +810,7 @@
     "0nD62ke95NJvAI8chsRjRg": {
       "name": "City of Tears",
       "artist": "Christopher Larkin, Amelia Jones",
-      "count": 1
+      "count": 2
     },
     "4blpKVkTvNgEWIlwKWMceR": {
       "name": "なんどだって約束！",
@@ -885,7 +885,7 @@
     "3WlHeBv2athRcNTwbfjg0b": {
       "name": "Back to Where It Began",
       "artist": "Rockin' For Decades",
-      "count": 2
+      "count": 3
     },
     "656Ipbib8V7vJShg31rDIv": {
       "name": "きゅ〜まい＊flower",
@@ -905,7 +905,7 @@
     "4jiyKqRJ25IjaCBaJasQpt": {
       "name": "キセキヒカル",
       "artist": "Aqours",
-      "count": 1
+      "count": 2
     },
     "3zjSOc0XcoOpRoh2fyfB35": {
       "name": "Edel Lilie",
@@ -975,7 +975,7 @@
     "3QRii5A35ZfsGGiPrv9k0j": {
       "name": "異次元★♥BIGBANG",
       "artist": "島村卯月 (CV: 大橋彩香), 最上静香 (CV.田所あずさ), 月岡恋鐘 (CV.礒部花凜), 高海千歌 (CV.伊波杏樹), 上原歩夢 (CV.大西亜玖璃), 澁谷かのん (CV.伊達さゆり), 日野下花帆 (CV.楡井希実)",
-      "count": 1
+      "count": 2
     },
     "5AQxiOtc3EsQSQP2wirgg2": {
       "name": "ナカナ イナ カナイ",
@@ -1030,12 +1030,12 @@
     "0UpfqToYuoB8rUYDQI6nJA": {
       "name": "吹雪",
       "artist": "西沢幸奏",
-      "count": 1
+      "count": 2
     },
     "0LimjB4B9s5nh81W2HQmS2": {
       "name": "HIBANA―火花―",
       "artist": "いきづらい部！, 駒形花火(CV.藤野こころ)",
-      "count": 1
+      "count": 2
     },
     "6pDxzY3V1Df7RxLZuxMG7F": {
       "name": "ホワイト ノスタルジア",
@@ -1045,7 +1045,7 @@
     "2EPQXOr3VLvDImQnoHOYO3": {
       "name": "One More Last Time",
       "artist": "Henry Young, Ashley Alisha",
-      "count": 2
+      "count": 3
     },
     "5EhTNo5ex4aAcYSDp1BG5j": {
       "name": "ピンキー・プロミス",
@@ -1060,7 +1060,7 @@
     "0WpDulmFSKKXr0Qfk5PDZD": {
       "name": "Sacred world",
       "artist": "RAISE A SUILEN",
-      "count": 1
+      "count": 2
     },
     "7uIyzCZKGk9K2EXnb3BtrR": {
       "name": "Mantis Lords",
@@ -1140,7 +1140,7 @@
     "7zxz9xLJvou9iSRYiIq3TX": {
       "name": "影色舞",
       "artist": "MyGO!!!!!",
-      "count": 1
+      "count": 2
     },
     "2LpBokrAiZaTTAoStHMKKP": {
       "name": "Yusaishoku Eureka",
@@ -1150,7 +1150,7 @@
     "3ITmLRVfTAQkdBgCUyrBeA": {
       "name": "Open Up My Heart",
       "artist": "The Winking Owl",
-      "count": 1
+      "count": 2
     },
     "33OvdvQWlQ7Djzo6HeSfYC": {
       "name": "にこいちミライ",
@@ -1160,7 +1160,7 @@
     "68pyZjn31y1s2MKgoOu4ug": {
       "name": "詩超絆",
       "artist": "MyGO!!!!!",
-      "count": 1
+      "count": 2
     },
     "3rRkDjqEy2n8Qi930AjiSF": {
       "name": "至上主義アドトラック",
@@ -1215,7 +1215,7 @@
     "0ZOdvpFjoL8XpR49hEideA": {
       "name": "Nice to Meet You, Roach",
       "artist": "Superdou",
-      "count": 1
+      "count": 2
     },
     "4I5Bsfl4gdoRcK3AF47hVf": {
       "name": "黒のバースデイ",
@@ -1250,7 +1250,7 @@
     "7KIPsvQQtxa8bzdxfA2eKB": {
       "name": "“UNIONS” Road",
       "artist": "Roselia",
-      "count": 1
+      "count": 2
     },
     "49UM7E3WP63YVtdp9CuIUY": {
       "name": "The Boon of Immortality",
@@ -1310,7 +1310,7 @@
     "3kc4BXcgIP55qpPmdArZRi": {
       "name": "はじめの一歩",
       "artist": "Junpei Fujita",
-      "count": 1
+      "count": 2
     },
     "4oVdhvxZrKQTM9ZsUIZa3S": {
       "name": "December",
@@ -1410,7 +1410,7 @@
     "4xNLwVQQqiJeuNx65CSAJd": {
       "name": "Compared Child - English Cover",
       "artist": "JubyPhonic",
-      "count": 1
+      "count": 2
     },
     "2khCn0FtcHpiOPRchJxjfs": {
       "name": "You Suck at Love",
@@ -1476,6 +1476,101 @@
       "name": "八芒星ダンス",
       "artist": "Ave Mujica",
       "count": 2
+    },
+    "5N5WcSciZ3I8QRRczhJzbZ": {
+      "name": "るんっ♪てぃてぃー！",
+      "artist": "Pastel*Palettes",
+      "count": 1
+    },
+    "1sBEdnQ0GFLG82thCDKsYq": {
+      "name": "夏めきペイン (104期Ver.)",
+      "artist": "蓮ノ空女学院スクールアイドルクラブ",
+      "count": 1
+    },
+    "3RiYi67LMqBpopK1b1D0fb": {
+      "name": "Citrus Love",
+      "artist": "Bao The Whale, Overspace",
+      "count": 1
+    },
+    "29vY6gIKRje259YNZ7FyDb": {
+      "name": "月夜見海月",
+      "artist": "スリーズブーケ",
+      "count": 1
+    },
+    "74ny9aqR7SaJ2ZSaSnPSGY": {
+      "name": "Life Is Inexhaustible",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "1xwYqbWwl2DBDmXnWErYsZ": {
+      "name": "THE HISTORIC...",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "06cY8jv4vjF8xW0RwuDYpw": {
+      "name": "stars we chase",
+      "artist": "ミア・テイラー (CV.内田 秀)",
+      "count": 1
+    },
+    "2ZatDCxyPwTS1bZCbQ6ZnG": {
+      "name": "BURN BURN",
+      "artist": "ストレイライト",
+      "count": 1
+    },
+    "3o9kpgkIcffx0iSwxhuNI2": {
+      "name": "Numb Little Bug",
+      "artist": "Em Beihold",
+      "count": 1
+    },
+    "4KnNm7hlCemSnknSVmwaP3": {
+      "name": "Hareklavit",
+      "artist": "Keygen Church",
+      "count": 1
+    },
+    "73PAbYaVbnFG0tQ4aBfxeN": {
+      "name": "I Ain't Worried",
+      "artist": "OneRepublic",
+      "count": 1
+    },
+    "7Ghf5I1Nvrx0QmAJHxLB3T": {
+      "name": "燦々",
+      "artist": "Afterglow",
+      "count": 1
+    },
+    "2FhUOU5p5ZCMOxPkRO1bAL": {
+      "name": "チューニング",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "5KZMmMJLzV4yWWVqEzbN4r": {
+      "name": "in my words",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "7cSGyahLFeXWyhTmJCoYmh": {
+      "name": "Hitchcock",
+      "artist": "Rachie",
+      "count": 1
+    },
+    "7mYSNbvMKfyNlkwAFPMV4N": {
+      "name": "In the Wild North",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "37o4hZa24AZRREyq0c50Oa": {
+      "name": "Oriental Drop",
+      "artist": "KARUT",
+      "count": 1
+    },
+    "1DSlH3bKoMyah4hythflEG": {
+      "name": "Memories of Kindness",
+      "artist": "Kano",
+      "count": 1
+    },
+    "734cyaTXP3BEcmcEkBo2aS": {
+      "name": "夢を撃ち抜く瞬間に！",
+      "artist": "Poppin'Party",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -1493,7 +1588,7 @@
     },
     "2YvlK6lKiKVjXxsjvNbnqg": {
       "name": "HOYO-MiX",
-      "count": 31
+      "count": 34
     },
     "3ao3jf5d70Tf4fPh2bnXVl": {
       "name": "We The Kings",
@@ -1505,11 +1600,11 @@
     },
     "2ew3H8jZrLxHHqbs0b14F8": {
       "name": "Junpei Fujita",
-      "count": 2
+      "count": 4
     },
     "7it8CXxJEe5Rn1fSl34ugQ": {
       "name": "上原歩夢 (CV.大西亜玖璃)",
-      "count": 5
+      "count": 6
     },
     "5htVtReJ3NAwcAdxdHpim3": {
       "name": "ClariS",
@@ -1529,7 +1624,7 @@
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 37
+      "count": 39
     },
     "1Ffb6ejR6Fe5IamqA5oRUF": {
       "name": "Bring Me The Horizon",
@@ -1573,7 +1668,7 @@
     },
     "12BquJvJVg8XFRB3M90MmJ": {
       "name": "Morfonica",
-      "count": 9
+      "count": 10
     },
     "5BKIH2Kwc6LbetG04Boai7": {
       "name": "Ave Mujica",
@@ -1589,7 +1684,7 @@
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 47
+      "count": 49
     },
     "3SNFK5uJ7eOBLqjtFTcPB9": {
       "name": "安達(CV:鬼頭明里)",
@@ -1601,7 +1696,7 @@
     },
     "6zxQda06WxXX8GmCeYstwV": {
       "name": "Aqours",
-      "count": 15
+      "count": 17
     },
     "3O0kLS5sLZ41XZRxjBKmLF": {
       "name": "Konomi Suzuki",
@@ -1613,15 +1708,15 @@
     },
     "2EqaSEa0WkE59Aca9iXSYj": {
       "name": "『ユイカ』",
-      "count": 2
+      "count": 3
     },
     "2RVXnU56kIClg1UbAW9ehz": {
       "name": "KARUT",
-      "count": 5
+      "count": 6
     },
     "6vwjIs0tbIiseJMR3pqwiL": {
       "name": "Beartooth",
-      "count": 2
+      "count": 3
     },
     "5AeHYcYFgZ8VHULQk0vHM2": {
       "name": "小原鞠莉 (CV.鈴木愛奈)",
@@ -1641,27 +1736,27 @@
     },
     "7vOsyxqAygo6QgUJ5AIeyr": {
       "name": "Kotoha Tanaka (CV: Risa Taneda)",
-      "count": 3
+      "count": 4
     },
     "3Amsmaln3plXWWVJi684Kr": {
       "name": "Momoko Suou (CV: Keiko Watanabe)",
-      "count": 3
+      "count": 4
     },
     "71gXraRrIXOxtuvIGPhQKw": {
       "name": "Konomi Baba (CV: Minami Takahashi)",
-      "count": 3
+      "count": 4
     },
     "7ziIYbwnpeaMZzmmAiEMKs": {
       "name": "Mizuki Makabe (CV: Rika Abe)",
-      "count": 3
+      "count": 4
     },
     "3XapQeYIT9vl10CnAAZGxD": {
       "name": "Tsumugi Shiraishi (CV: Saki Minami)",
-      "count": 3
+      "count": 4
     },
     "2XzrQN7hxZibYdVEbl0nO6": {
       "name": "Poppin'Party",
-      "count": 19
+      "count": 22
     },
     "5nGIFgo0shDenQYSE0Sn7c": {
       "name": "Evanescence",
@@ -1669,15 +1764,15 @@
     },
     "2SW5wli9uAsYHQnezGESFB": {
       "name": "Rachie",
-      "count": 9
+      "count": 10
     },
     "7BFfb40nQrs3xKRMGK1GrC": {
       "name": "Henry Young",
-      "count": 5
+      "count": 6
     },
     "63P6hjn73jNbnEFT0gKWKk": {
       "name": "Ashley Alisha",
-      "count": 5
+      "count": 6
     },
     "4nhgAvJhMQMK4pVA1xVuew": {
       "name": "Yoshino Nanjo",
@@ -1685,7 +1780,7 @@
     },
     "4n97ifZWNPLSPKC6KzfGxg": {
       "name": "Pastel*Palettes",
-      "count": 13
+      "count": 16
     },
     "4CS5ASqHbFf9YKjlkkd2cN": {
       "name": "優木せつ菜 (CV.楠木ともり)",
@@ -1697,7 +1792,7 @@
     },
     "6L7wKf6aQv6A3OpiuMITqM": {
       "name": "スリーズブーケ",
-      "count": 5
+      "count": 6
     },
     "3WfJ1OtrWI7RViX9DMyEGy": {
       "name": "Mayday Parade",
@@ -1717,7 +1812,7 @@
     },
     "5o5tkWvWYdyyAKhNr8vlMq": {
       "name": "MyGO!!!!!",
-      "count": 12
+      "count": 15
     },
     "6MDME20pz9RveH9rEXvrOM": {
       "name": "Clean Bandit",
@@ -1761,7 +1856,7 @@
     },
     "48UrAAuut2mSFi2k9KmV1c": {
       "name": "コメティック",
-      "count": 5
+      "count": 6
     },
     "0PyKHNnxTNPQDA4Ow7jRnd": {
       "name": "DiverDiva",
@@ -1797,7 +1892,7 @@
     },
     "6zPsF3A9PvZ4s0NG6z76up": {
       "name": "RAISE A SUILEN",
-      "count": 7
+      "count": 8
     },
     "5vIveF4PTVZwgynLZmtkqw": {
       "name": "白井夢結(CV:夏吉ゆうこ)",
@@ -1853,7 +1948,7 @@
     },
     "3YkgOH8w0F49DIP1l9NDC2": {
       "name": "JubyPhonic",
-      "count": 3
+      "count": 4
     },
     "2dbjQX4XbIMrb5kayolqSZ": {
       "name": "Chewie Melodies",
@@ -1889,35 +1984,35 @@
     },
     "0yaxRS7sYtdmwpNIyA1UuR": {
       "name": "ダイワスカーレット (CV. 木村千咲)",
-      "count": 1
+      "count": 2
     },
     "613a940AwltjxfJv9vqBgG": {
       "name": "グラスワンダー (CV. 前田玲奈)",
-      "count": 1
+      "count": 2
     },
     "0HmlG1tmStQxv3UhMNUpXP": {
       "name": "テイエムオペラオー (CV. 徳井青空)",
-      "count": 1
+      "count": 2
     },
     "68SOpX4lz1qAQoQsyvKvXO": {
       "name": "ナリタブライアン (CV. 衣川里佳)",
-      "count": 1
+      "count": 2
     },
     "2ElPdL2qFLO3Apwz0deRWO": {
       "name": "シンボリルドルフ (CV. 田所あずさ)",
-      "count": 1
+      "count": 2
     },
     "5nKLtpb9d7l5i097fKZYnO": {
       "name": "エアグルーヴ (CV. 青木瑠璃子)",
-      "count": 1
+      "count": 2
     },
     "6Qi7KuRGCkHX22OAEFq3vn": {
       "name": "マヤノトップガン (CV. 星谷美緒)",
-      "count": 1
+      "count": 2
     },
     "4640XyVEeNXwxenpk8Ilmt": {
       "name": "ミホノブルボン (CV. 長谷川育美)",
-      "count": 1
+      "count": 2
     },
     "1mcQmE9C1mtNXk1i0qrPdA": {
       "name": "sumimi",
@@ -1941,7 +2036,7 @@
     },
     "54hnRUYsDChS7pkIRHiz5P": {
       "name": "ミア・テイラー (CV.内田 秀)",
-      "count": 1
+      "count": 2
     },
     "06jSjpC81wzjoUoE61Fhdn": {
       "name": "NANAOAKARI",
@@ -1961,7 +2056,7 @@
     },
     "4NiJW4q9ichVqL1aUsgGAN": {
       "name": "A Day To Remember",
-      "count": 2
+      "count": 3
     },
     "6dU7gPN2BhEPfO5QHLt7es": {
       "name": "Lorne Balfe",
@@ -1969,23 +2064,23 @@
     },
     "1DJHntdu7NoSc8rd4b7GcT": {
       "name": "小糸 侑(CV:高田憂希)",
-      "count": 2
+      "count": 3
     },
     "6qUczxgk62pVNKkA04wAcp": {
       "name": "七海燈子(CV:寿 美菜子)",
-      "count": 2
+      "count": 3
     },
     "4Gahj9N72kVKOBZbKMu0OI": {
       "name": "Afterglow",
-      "count": 2
+      "count": 3
     },
     "13kMpt8IdcHcdxPLcJrgU2": {
       "name": "Christopher Larkin",
-      "count": 2
+      "count": 3
     },
     "1S8s6zVDemTvwoVUs80IE4": {
       "name": "Amelia Jones",
-      "count": 1
+      "count": 2
     },
     "7ucOhItVkxNqunNLo8AkzN": {
       "name": "fripSide",
@@ -2045,7 +2140,7 @@
     },
     "2mYqxXIhhzNE3bLwm3X0f7": {
       "name": "Rockin' For Decades",
-      "count": 2
+      "count": 3
     },
     "1qqdO7xMptucPDMopsOdkr": {
       "name": "State Champs",
@@ -2061,7 +2156,7 @@
     },
     "0wxxGaOimpL4nk3lpC0WGy": {
       "name": "Superdou",
-      "count": 2
+      "count": 3
     },
     "0N8XbKOOPtJqiSZcjKPfCI": {
       "name": "丸山彩 from Pastel*Palettes",
@@ -2073,11 +2168,11 @@
     },
     "2KO3nQQqN4LJAKQebedEHF": {
       "name": "澁谷かのん (CV.伊達さゆり)",
-      "count": 2
+      "count": 3
     },
     "3K0kUxY4moTB2FF7nYLgzs": {
       "name": "日野下花帆 (CV.楡井希実)",
-      "count": 2
+      "count": 3
     },
     "4BZs8fDixaE49bgj2xMjPr": {
       "name": "高坂穂乃果(CV.新田恵海)",
@@ -2085,7 +2180,7 @@
     },
     "6plej5RLgqzBFny1o6uODr": {
       "name": "高海千歌 (CV.伊波杏樹)",
-      "count": 3
+      "count": 4
     },
     "0yF5feBSqKd4frxmdkft3O": {
       "name": "桜内梨子 (CV.逢田梨香子)",
@@ -2097,15 +2192,15 @@
     },
     "6RQ5VjHW97K397QfPd0aXt": {
       "name": "島村卯月 (CV: 大橋彩香)",
-      "count": 1
+      "count": 2
     },
     "66UKyfIWbPvoH82zGZlkdH": {
       "name": "最上静香 (CV.田所あずさ)",
-      "count": 1
+      "count": 2
     },
     "2Nascsj90mN48cZBUS4CPA": {
       "name": "月岡恋鐘 (CV.礒部花凜)",
-      "count": 1
+      "count": 2
     },
     "3m7Y1adYVPRrEcAFffxV7Q": {
       "name": "花園たえ(CV:大塚紗英)",
@@ -2137,15 +2232,15 @@
     },
     "5aiaXK8lcIBT52N1WmN9BK": {
       "name": "西沢幸奏",
-      "count": 1
+      "count": 2
     },
     "1zJfgB2BeMgTB3pXkgrg3P": {
       "name": "いきづらい部！",
-      "count": 1
+      "count": 2
     },
     "6hUH7KF2GYhDXmOGQluTyu": {
       "name": "駒形花火(CV.藤野こころ)",
-      "count": 1
+      "count": 2
     },
     "4RCOP50kvNoZY3UwZcZ5AC": {
       "name": "ミリアム・ヒルデガルド・v・グロピウス(CV:高橋花林)",
@@ -2177,7 +2272,7 @@
     },
     "08aT4nW2iKh4WRoYojWmDE": {
       "name": "The Winking Owl",
-      "count": 1
+      "count": 2
     },
     "18Zr9CaElvS40S0AtizMWZ": {
       "name": "hololive IDOL PROJECT",
@@ -2265,6 +2360,38 @@
     },
     "2p4FqHnazRucYQHyDCdBrJ": {
       "name": "Simple Plan",
+      "count": 1
+    },
+    "1bY7QMGccPmba1f1frZ8Xb": {
+      "name": "蓮ノ空女学院スクールアイドルクラブ",
+      "count": 1
+    },
+    "2TERX3Wyzpip8d9uw07qYZ": {
+      "name": "Bao The Whale",
+      "count": 1
+    },
+    "2DavS3976uZWJvbYH7sbuj": {
+      "name": "Overspace",
+      "count": 1
+    },
+    "493MBQPclwtXx4zWgCalzd": {
+      "name": "ストレイライト",
+      "count": 1
+    },
+    "7o2ZQYM7nTsaVdkXY38UAA": {
+      "name": "Em Beihold",
+      "count": 1
+    },
+    "49yTs5PHrOjyslAqSF2iCG": {
+      "name": "Keygen Church",
+      "count": 1
+    },
+    "5Pwc4xIPtQLFEnJriah9YJ": {
+      "name": "OneRepublic",
+      "count": 1
+    },
+    "6x0uAbxmfF2engOvb8Oplu": {
+      "name": "Kano",
       "count": 1
     }
   }
