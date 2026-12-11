@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T10:57:39.675Z",
+  "updatedAt": "2026-12-11T04:06:30.793Z",
   "monthKey": "2026-12",
-  "lastPolledAt": 1796900049239,
+  "lastPolledAt": 1796961933020,
   "topTrack": {
     "name": "TearJerker",
     "artist": "夢限大みゅーたいぷ",
@@ -14,7 +14,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb12ebaaa0623389e5dc7d8b3c",
     "url": "https://open.spotify.com/artist/2EzWYxIHqUD1RWBOuSjxtK",
     "genres": [],
-    "playCount": 54
+    "playCount": 104
   },
   "trackPlayCounts": {
     "3znfvELPxknjHKgk5zOLtN": {
@@ -840,7 +840,7 @@
     "5zz4jsVaX3OPx4ZK5kaaBa": {
       "name": "超惑星Xへの旅",
       "artist": "夢限大みゅーたいぷ",
-      "count": 3
+      "count": 53
     },
     "3jizBdzPFS3ElexhMnuviI": {
       "name": "Morose Dreamer",
@@ -1854,7 +1854,7 @@
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 54
+      "count": 104
     },
     "3SNFK5uJ7eOBLqjtFTcPB9": {
       "name": "安達(CV:鬼頭明里)",
