@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T00:59:04.939Z",
+  "updatedAt": "2027-01-02T07:33:11.783Z",
   "monthKey": "2027-01",
-  "lastPolledAt": 1798851304180,
+  "lastPolledAt": 1798874941425,
   "topTrack": {
     "name": "顔",
     "artist": "Ave Mujica",
@@ -14,7 +14,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb12ebaaa0623389e5dc7d8b3c",
     "url": "https://open.spotify.com/artist/2EzWYxIHqUD1RWBOuSjxtK",
     "genres": [],
-    "playCount": 4
+    "playCount": 7
   },
   "trackPlayCounts": {
     "618sNpgK4RGCaqF3s5eP1C": {
@@ -25,87 +25,87 @@
     "4KnNm7hlCemSnknSVmwaP3": {
       "name": "Hareklavit",
       "artist": "Keygen Church",
-      "count": 1
+      "count": 2
     },
     "3FTc8QsYzs2PRo8fTQ5JyM": {
       "name": "Night of Nights",
       "artist": "RichaadEB",
-      "count": 1
+      "count": 2
     },
     "2Pc3uQU2zILsSvr2orD82o": {
       "name": "Kaiten Screw!!!",
       "artist": "KARUT",
-      "count": 1
+      "count": 2
     },
     "47BBI51FKFwOMlIiX6m8ya": {
       "name": "I Want It That Way",
       "artist": "Backstreet Boys",
-      "count": 1
+      "count": 2
     },
     "3InXtCeZlSGPFdUpeVaiIP": {
       "name": "Crisis",
       "artist": "WSTR",
-      "count": 1
+      "count": 2
     },
     "2FSeQD4Tk5ELPtbJHIT1ea": {
       "name": "Clear Morning",
       "artist": "Yui Ogura",
-      "count": 1
+      "count": 2
     },
     "1XIWSYnXC3qvytNmaAFG3T": {
       "name": "余韻",
       "artist": "三船栞子 (CV.小泉萌香)",
-      "count": 1
+      "count": 2
     },
     "1e6dkNtmWM80Od29g9pJgk": {
       "name": "いつだってfor you!",
       "artist": "エマ・ヴェルデ (CV.指出毬亜)",
-      "count": 1
+      "count": 2
     },
     "5uFJdtfMv3gzC0V1iNF8pJ": {
       "name": "DIVE！",
       "artist": "優木せつ菜 (CV.楠木ともり)",
-      "count": 1
+      "count": 2
     },
     "4m9bU1ifWPGprAtAab3VZn": {
       "name": "KiLLKiSS",
       "artist": "Ave Mujica",
-      "count": 1
+      "count": 2
     },
     "4VwhDHPgNVr0xoDB0ZyDyG": {
       "name": "ピコっと！パピっと！！ガルパ☆ピコ！！！",
       "artist": "戸山香澄(CV:愛美), 美竹 蘭(CV:佐倉綾音), 丸山 彩(CV:前島亜美), 湊 友希那(CV:相羽あいな), 弦巻こころ(CV:伊藤美来)",
-      "count": 1
+      "count": 2
     },
     "1ZTni1JBrvpa6TaipvQ8ZW": {
       "name": "Through The Night",
       "artist": "Alohaii, Yuuka Bear",
-      "count": 1
+      "count": 2
     },
     "3RiYi67LMqBpopK1b1D0fb": {
       "name": "Citrus Love",
       "artist": "Bao The Whale, Overspace",
-      "count": 1
+      "count": 2
     },
     "5KZMmMJLzV4yWWVqEzbN4r": {
       "name": "in my words",
       "artist": "夢限大みゅーたいぷ",
-      "count": 1
+      "count": 2
     },
     "51pypU0qsKgWwiPdMuCzmi": {
       "name": "これはぼくたちの生存のあらすじ",
       "artist": "夢限大みゅーたいぷ",
-      "count": 1
+      "count": 2
     },
     "0Dklzfld08rmpuUXFvdkkm": {
       "name": "The Little Jack Frost Clan",
       "artist": "HOYO-MiX",
-      "count": 1
+      "count": 2
     },
     "0VWWojVxx5JF7QVwg6EMiV": {
       "name": "メモワール・アンタクト",
       "artist": "幽谷霧子 (CV.結名美月)",
-      "count": 1
+      "count": 2
     },
     "7KIPsvQQtxa8bzdxfA2eKB": {
       "name": "“UNIONS” Road",
@@ -356,6 +356,141 @@
       "name": "Crucifix X",
       "artist": "Ave Mujica",
       "count": 1
+    },
+    "3uXD2gHqRs6mitblJm9kng": {
+      "name": "ハミングフレンド (高海千歌 Solo Ver.)",
+      "artist": "高海千歌 (CV.伊波杏樹)",
+      "count": 1
+    },
+    "0asJiqD3Xwvjxhjzxe2XmZ": {
+      "name": "FIRE BIRD",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "2GP0PeV4rJ5Llgm5u4Qi1j": {
+      "name": "前へススメ！",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "2vQrgBIkFTILDjXaY1AMxX": {
+      "name": "Eruption",
+      "artist": "Epic Score",
+      "count": 1
+    },
+    "6BgQWUJd3BXytOhZZv7OW7": {
+      "name": "Colorful Dreams! Colorful Smiles!",
+      "artist": "Nijigasaki High School Idol Club",
+      "count": 1
+    },
+    "4H0h0dLqZl6mR4Lt4vdIXx": {
+      "name": "Sonorous",
+      "artist": "Morfonica",
+      "count": 1
+    },
+    "2qFUf9vh3e9CtCrkPMwMZz": {
+      "name": "レゴリス",
+      "artist": "ローレライ（歌：水上スイ）",
+      "count": 1
+    },
+    "6trvO6Cyl8G7HmAz9p9XgR": {
+      "name": "Fallout",
+      "artist": "Lorne Balfe",
+      "count": 1
+    },
+    "16exrY95yucY3Mkf7qIzhp": {
+      "name": "A Cup of Liber-tea (Helldivers 2 Main Theme)",
+      "artist": "Wilbert Roget, II",
+      "count": 1
+    },
+    "6CT0VzUjcq0hz64CeppUdO": {
+      "name": "みゅーたんとミュータント",
+      "artist": "夢限大みゅーたいぷ",
+      "count": 1
+    },
+    "1vdYPvIKC9ekIGbUWmTP2z": {
+      "name": "Guruguru Live",
+      "artist": "由崎司(CV:鬼頭明里)",
+      "count": 1
+    },
+    "11DQVzIqXvyfOM0Io6U7xK": {
+      "name": "How Far I'll Go",
+      "artist": "Jonathan Young, Peyton Parrish, RichaadEB",
+      "count": 1
+    },
+    "1DSlH3bKoMyah4hythflEG": {
+      "name": "Memories of Kindness",
+      "artist": "Kano",
+      "count": 1
+    },
+    "4lypt03XVYnSat94IWFVPd": {
+      "name": "焚音打",
+      "artist": "MyGO!!!!!",
+      "count": 1
+    },
+    "2TIeha2ARcgw3cZT42eOfP": {
+      "name": "しゅわりん☆どり～みん",
+      "artist": "Pastel*Palettes",
+      "count": 1
+    },
+    "7fh1kd9kH1F6aw1zjFOI6X": {
+      "name": "天球(そら)のMúsica",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "3PLevnzVw3p1PnE1NrRQn4": {
+      "name": "Shinzo wo Sasageyo !",
+      "artist": "Linked Horizon",
+      "count": 1
+    },
+    "06cY8jv4vjF8xW0RwuDYpw": {
+      "name": "stars we chase",
+      "artist": "ミア・テイラー (CV.内田 秀)",
+      "count": 1
+    },
+    "07GOmymyQUhf6Wiq5cthFf": {
+      "name": "Solitude Rain",
+      "artist": "桜坂しずく (CV.前田佳織里)",
+      "count": 1
+    },
+    "0RvvNjSDtNedo0dy8C2TAC": {
+      "name": "hope ur happy",
+      "artist": "Until I Wake",
+      "count": 1
+    },
+    "2EXMoOCIHbhnLzDg5gZZ4U": {
+      "name": "DIVINE",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "2nMVkKOSXWlx39bDb6O3Ac": {
+      "name": "もういちど ルミナス",
+      "artist": "ClariS, 丸山彩 from Pastel*Palettes",
+      "count": 1
+    },
+    "6vzxtLRnG1F2XrSD0O41lv": {
+      "name": "Shelter (Piano Arrange) - Cover",
+      "artist": "JubyPhonic",
+      "count": 1
+    },
+    "1U9DXW2cBhCju3l0OWK1i6": {
+      "name": "壱雫空",
+      "artist": "MyGO!!!!!",
+      "count": 1
+    },
+    "66JWJ7mOd9b44FPM515HrX": {
+      "name": "THE SECRET NiGHT",
+      "artist": "DiverDiva",
+      "count": 1
+    },
+    "3Xfg7AegXaDLoD5GOUMf2e": {
+      "name": "My Demons",
+      "artist": "STARSET",
+      "count": 1
+    },
+    "5XvpDIZqga1XDpt8HcAUOA": {
+      "name": "realize",
+      "artist": "Atarayo",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -365,103 +500,103 @@
     },
     "49yTs5PHrOjyslAqSF2iCG": {
       "name": "Keygen Church",
-      "count": 1
+      "count": 2
     },
     "4IF11U0nzFhAaLDGZH3vSx": {
       "name": "RichaadEB",
-      "count": 1
+      "count": 3
     },
     "2RVXnU56kIClg1UbAW9ehz": {
       "name": "KARUT",
-      "count": 2
+      "count": 3
     },
     "5rSXSAkZ67PYJSvpUpkOr7": {
       "name": "Backstreet Boys",
-      "count": 1
+      "count": 2
     },
     "0ofhRkasSdhp6LUs7tFcF7": {
       "name": "WSTR",
-      "count": 1
+      "count": 2
     },
     "4BVBO54UlQrzDW66hSEefy": {
       "name": "Yui Ogura",
-      "count": 1
+      "count": 2
     },
     "2wFPTxM1Xl1f5vUk1jPY3d": {
       "name": "三船栞子 (CV.小泉萌香)",
-      "count": 1
+      "count": 2
     },
     "23JZudIPdcNEhcV5DfDq5M": {
       "name": "エマ・ヴェルデ (CV.指出毬亜)",
-      "count": 1
+      "count": 2
     },
     "4CS5ASqHbFf9YKjlkkd2cN": {
       "name": "優木せつ菜 (CV.楠木ともり)",
-      "count": 1
+      "count": 2
     },
     "5BKIH2Kwc6LbetG04Boai7": {
       "name": "Ave Mujica",
-      "count": 10
+      "count": 13
     },
     "4qqHB9SmuXrOopifD0YzMa": {
       "name": "戸山香澄(CV:愛美)",
-      "count": 1
+      "count": 2
     },
     "1I1n83hJ3xoQcf1YUmxOis": {
       "name": "美竹 蘭(CV:佐倉綾音)",
-      "count": 1
+      "count": 2
     },
     "4yvuKmdw1adgH4GC6d5tJ9": {
       "name": "丸山 彩(CV:前島亜美)",
-      "count": 1
+      "count": 2
     },
     "5tb5Ya8txUfxvU3USDffwT": {
       "name": "湊 友希那(CV:相羽あいな)",
-      "count": 1
+      "count": 2
     },
     "7p71sCKDBWLEJT8qTFHhSk": {
       "name": "弦巻こころ(CV:伊藤美来)",
-      "count": 1
+      "count": 2
     },
     "3kNWENaTd7pb0xFqNuq7Sc": {
       "name": "Alohaii",
-      "count": 2
+      "count": 3
     },
     "59Mrjc0zATvjSZ0mLsmphn": {
       "name": "Yuuka Bear",
-      "count": 1
+      "count": 2
     },
     "2TERX3Wyzpip8d9uw07qYZ": {
       "name": "Bao The Whale",
-      "count": 1
+      "count": 2
     },
     "2DavS3976uZWJvbYH7sbuj": {
       "name": "Overspace",
-      "count": 1
+      "count": 2
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 4
+      "count": 7
     },
     "2YvlK6lKiKVjXxsjvNbnqg": {
       "name": "HOYO-MiX",
-      "count": 2
+      "count": 3
     },
     "2cqPrv4nO5puTb0WBGaso3": {
       "name": "幽谷霧子 (CV.結名美月)",
-      "count": 1
+      "count": 2
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 7
+      "count": 8
     },
     "5o5tkWvWYdyyAKhNr8vlMq": {
       "name": "MyGO!!!!!",
-      "count": 2
+      "count": 4
     },
     "4Kyb02r7dR3H1PH7pYkb8X": {
       "name": "Epic Score",
-      "count": 3
+      "count": 4
     },
     "2XIbOWDT5vZPW7jNyzdfcK": {
       "name": "Caskets",
@@ -497,11 +632,11 @@
     },
     "3YkgOH8w0F49DIP1l9NDC2": {
       "name": "JubyPhonic",
-      "count": 2
+      "count": 3
     },
     "6xWuh7ypIYMh9BhqfHtQN1": {
       "name": "Nijigasaki High School Idol Club",
-      "count": 2
+      "count": 3
     },
     "3QaxveoTiMetZCMp1sftiu": {
       "name": "Waterparks",
@@ -541,7 +676,7 @@
     },
     "2XzrQN7hxZibYdVEbl0nO6": {
       "name": "Poppin'Party",
-      "count": 4
+      "count": 5
     },
     "1cqB0cMBR5OooKEEhRbWpl": {
       "name": "Joe Kraemer",
@@ -585,7 +720,7 @@
     },
     "4n97ifZWNPLSPKC6KzfGxg": {
       "name": "Pastel*Palettes",
-      "count": 2
+      "count": 3
     },
     "48UrAAuut2mSFi2k9KmV1c": {
       "name": "コメティック",
@@ -621,6 +756,74 @@
     },
     "54hnRUYsDChS7pkIRHiz5P": {
       "name": "ミア・テイラー (CV.内田 秀)",
+      "count": 2
+    },
+    "6plej5RLgqzBFny1o6uODr": {
+      "name": "高海千歌 (CV.伊波杏樹)",
+      "count": 1
+    },
+    "12BquJvJVg8XFRB3M90MmJ": {
+      "name": "Morfonica",
+      "count": 1
+    },
+    "2ScjBZKTBFqJ5Rj9lgo0e8": {
+      "name": "ローレライ（歌：水上スイ）",
+      "count": 1
+    },
+    "6dU7gPN2BhEPfO5QHLt7es": {
+      "name": "Lorne Balfe",
+      "count": 1
+    },
+    "4b6Khs68thyzQrWRISZFrT": {
+      "name": "Wilbert Roget, II",
+      "count": 1
+    },
+    "3DZPDkF2LcgJBefu3J1k6k": {
+      "name": "由崎司(CV:鬼頭明里)",
+      "count": 1
+    },
+    "2IeMt1qx6ZVt1HFjdfE5tl": {
+      "name": "Jonathan Young",
+      "count": 1
+    },
+    "62uiaKAdkbY94iXJnXyKzc": {
+      "name": "Peyton Parrish",
+      "count": 1
+    },
+    "6x0uAbxmfF2engOvb8Oplu": {
+      "name": "Kano",
+      "count": 1
+    },
+    "3eNYrVLcWfjJ9JdH9kiPJO": {
+      "name": "Linked Horizon",
+      "count": 1
+    },
+    "6csqZOVRUvmw9RnBjb0daq": {
+      "name": "桜坂しずく (CV.前田佳織里)",
+      "count": 1
+    },
+    "4XYFjTd83FIwArFrWEYhd5": {
+      "name": "Until I Wake",
+      "count": 1
+    },
+    "5htVtReJ3NAwcAdxdHpim3": {
+      "name": "ClariS",
+      "count": 1
+    },
+    "0N8XbKOOPtJqiSZcjKPfCI": {
+      "name": "丸山彩 from Pastel*Palettes",
+      "count": 1
+    },
+    "0PyKHNnxTNPQDA4Ow7jRnd": {
+      "name": "DiverDiva",
+      "count": 1
+    },
+    "0kD8IT1CzF7js2XKM9lLLa": {
+      "name": "STARSET",
+      "count": 1
+    },
+    "2yRnjWtHzmDELwYaUiX0Yh": {
+      "name": "Atarayo",
       "count": 1
     }
   }
