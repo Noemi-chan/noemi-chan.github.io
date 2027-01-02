@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T07:33:11.783Z",
+  "updatedAt": "2027-01-02T14:56:36.614Z",
   "monthKey": "2027-01",
-  "lastPolledAt": 1798874941425,
+  "lastPolledAt": 1798901661606,
   "topTrack": {
     "name": "顔",
     "artist": "Ave Mujica",
@@ -14,7 +14,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb12ebaaa0623389e5dc7d8b3c",
     "url": "https://open.spotify.com/artist/2EzWYxIHqUD1RWBOuSjxtK",
     "genres": [],
-    "playCount": 7
+    "playCount": 8
   },
   "trackPlayCounts": {
     "618sNpgK4RGCaqF3s5eP1C": {
@@ -405,7 +405,7 @@
     "6CT0VzUjcq0hz64CeppUdO": {
       "name": "みゅーたんとミュータント",
       "artist": "夢限大みゅーたいぷ",
-      "count": 1
+      "count": 2
     },
     "1vdYPvIKC9ekIGbUWmTP2z": {
       "name": "Guruguru Live",
@@ -420,7 +420,7 @@
     "1DSlH3bKoMyah4hythflEG": {
       "name": "Memories of Kindness",
       "artist": "Kano",
-      "count": 1
+      "count": 2
     },
     "4lypt03XVYnSat94IWFVPd": {
       "name": "焚音打",
@@ -491,6 +491,156 @@
       "name": "realize",
       "artist": "Atarayo",
       "count": 1
+    },
+    "67RkkdJqrW8JbO5ugU3sTJ": {
+      "name": "NEO SKY, NEO MAP!",
+      "artist": "Nijigasaki High School Idol Club",
+      "count": 19
+    },
+    "0G9AVuZ44K6QKsFOX4wgJ9": {
+      "name": "CHASE!",
+      "artist": "優木せつ菜 (CV.楠木ともり)",
+      "count": 1
+    },
+    "5G35RrUNW28GBCHfVBe9CZ": {
+      "name": "Final Reckoning - Sacrifice Teaser - Bonus Track",
+      "artist": "Max Aruj, Alfie Godfrey",
+      "count": 1
+    },
+    "4eR1tqIsDouIiI1cbTuCMy": {
+      "name": "八芒星ダンス",
+      "artist": "Ave Mujica",
+      "count": 1
+    },
+    "5vcQssUaCMTHTFKQXuTITt": {
+      "name": "BRAVE JEWEL",
+      "artist": "Roselia",
+      "count": 1
+    },
+    "1jj0Ha1vWMf32ka1adO0Q2": {
+      "name": "Blood & Water",
+      "artist": "Memphis May Fire",
+      "count": 1
+    },
+    "0rhJ9wGqhToYEnelHSROqz": {
+      "name": "Stairs and Rooftops",
+      "artist": "Lorne Balfe",
+      "count": 1
+    },
+    "2oMWhelb6C0Flhx0n5TKoM": {
+      "name": "Sting",
+      "artist": "Concrete Castles",
+      "count": 1
+    },
+    "3NRYoA2lCeDF2ltxECA1e8": {
+      "name": "Everlasting",
+      "artist": "郭神琳(CV:星守紗凪)",
+      "count": 1
+    },
+    "05GuHr7o6FkD36OiGAl99Y": {
+      "name": "Marine Border Parasol",
+      "artist": "高海千歌 (CV.伊波杏樹), 桜内梨子 (CV.逢田梨香子), 渡辺 曜 (CV.斉藤朱夏)",
+      "count": 1
+    },
+    "2jPYsHFanS1lrfJngoUx3s": {
+      "name": "HOLLOW",
+      "artist": "Execution Day",
+      "count": 1
+    },
+    "2fHByeuosUhSryrMXjQJhY": {
+      "name": "運命のFilament",
+      "artist": "白井夢結(CV:夏吉ゆうこ)",
+      "count": 1
+    },
+    "58DZO7oMpMRAxtHVhuDFdl": {
+      "name": "Fireworks Beneath My Shoes",
+      "artist": "Rachie",
+      "count": 1
+    },
+    "2XhP4CgI2cbsGjYeLZbzpE": {
+      "name": "Criminally Dinner: Seisan to Evil Knife",
+      "artist": "Miki Hoshii (CV: Akiko Hasegawa), Ayumu Maihama (CV: Megumi Toda), Shizuka Mogami (CV: Azusa Tadokoro), Karen Shinomiya (CV: Yui Kondo), Iku Nakatani (CV: Akari Harashima)",
+      "count": 1
+    },
+    "16ckvh75PRhSKz7PkmCwpf": {
+      "name": "銀翼のアレジアンス -blade of truth-",
+      "artist": "アンティーカ",
+      "count": 1
+    },
+    "5EhTNo5ex4aAcYSDp1BG5j": {
+      "name": "ピンキー・プロミス",
+      "artist": "ミリアム・ヒルデガルド・v・グロピウス(CV:高橋花林)",
+      "count": 1
+    },
+    "74oAk5kk9HxpnxYNViPUQw": {
+      "name": "Eternal Light",
+      "artist": "DiverDiva",
+      "count": 1
+    },
+    "3Vt7DMsMUczbusomzFqtif": {
+      "name": "As Dawn and Dusk Merge",
+      "artist": "HOYO-MiX",
+      "count": 1
+    },
+    "408vxBzcZxn9FwCQIOGZTb": {
+      "name": "HELL! or HELL?",
+      "artist": "RAISE A SUILEN",
+      "count": 1
+    },
+    "6htBSRPTfR3mD3cB5afXvG": {
+      "name": "Aile - Harmonized version",
+      "artist": "Tsubasa Ibuki (CV: Machico), Julia (CV: Aimi), Mizuki Makabe (CV: Rika Abe)",
+      "count": 1
+    },
+    "7ahptM6ggRFr7sHYoALoJP": {
+      "name": "Mix shake!!",
+      "artist": "スリーズブーケ",
+      "count": 1
+    },
+    "78wJoAH4ENxHALiZqgWGjz": {
+      "name": "Value",
+      "artist": "Ado",
+      "count": 1
+    },
+    "3aZQTrc9svekofLsXrv9WZ": {
+      "name": "Shinku no Pasión",
+      "artist": "chicAAmor, Sayoko Takayama (CV: Yuri Komagata), Fuka Toyokawa (CV: Rie Suegara), Julia (CV: Aimi), Chizuru Nikaido (CV: Kanako Nomura)",
+      "count": 1
+    },
+    "6P1bG5AN1C1s7oTIF5nSm3": {
+      "name": "最強☆ソング",
+      "artist": "Poppin'Party",
+      "count": 1
+    },
+    "4eeEFwUuXJafqgJSSL9dza": {
+      "name": "The Exchange",
+      "artist": "Lorne Balfe",
+      "count": 1
+    },
+    "4wZcKcvGmPDbSazHXFw6ex": {
+      "name": "Stellar Stream",
+      "artist": "上原歩夢 (CV.大西亜玖璃)",
+      "count": 1
+    },
+    "44eo0BHw6yGD3loZQ0kAHY": {
+      "name": "ゆら・ゆらRing-Dong-Dance",
+      "artist": "Pastel*Palettes",
+      "count": 1
+    },
+    "4ogbBL1IaEdS64aJi7IFLO": {
+      "name": "二羽鶴",
+      "artist": "第五航空戦隊 <「翔鶴」「瑞鶴」（CV:野水伊織）>",
+      "count": 1
+    },
+    "5TpXNMoNyHiQADfECSfSBD": {
+      "name": "Just a Sunny Day for You",
+      "artist": "Rachie",
+      "count": 1
+    },
+    "2khCn0FtcHpiOPRchJxjfs": {
+      "name": "You Suck at Love",
+      "artist": "Simple Plan",
+      "count": 1
     }
   },
   "artistPlayCounts": {
@@ -532,11 +682,11 @@
     },
     "4CS5ASqHbFf9YKjlkkd2cN": {
       "name": "優木せつ菜 (CV.楠木ともり)",
-      "count": 2
+      "count": 3
     },
     "5BKIH2Kwc6LbetG04Boai7": {
       "name": "Ave Mujica",
-      "count": 13
+      "count": 14
     },
     "4qqHB9SmuXrOopifD0YzMa": {
       "name": "戸山香澄(CV:愛美)",
@@ -576,11 +726,11 @@
     },
     "2EzWYxIHqUD1RWBOuSjxtK": {
       "name": "夢限大みゅーたいぷ",
-      "count": 7
+      "count": 8
     },
     "2YvlK6lKiKVjXxsjvNbnqg": {
       "name": "HOYO-MiX",
-      "count": 3
+      "count": 4
     },
     "2cqPrv4nO5puTb0WBGaso3": {
       "name": "幽谷霧子 (CV.結名美月)",
@@ -588,7 +738,7 @@
     },
     "1bljHdc9g7V7ZLkYuf4yfy": {
       "name": "Roselia",
-      "count": 8
+      "count": 9
     },
     "5o5tkWvWYdyyAKhNr8vlMq": {
       "name": "MyGO!!!!!",
@@ -624,11 +774,11 @@
     },
     "6zPsF3A9PvZ4s0NG6z76up": {
       "name": "RAISE A SUILEN",
-      "count": 2
+      "count": 3
     },
     "5fHnNjwRhNBezGp6781fvz": {
       "name": "第五航空戦隊 <「翔鶴」「瑞鶴」（CV:野水伊織）>",
-      "count": 2
+      "count": 3
     },
     "3YkgOH8w0F49DIP1l9NDC2": {
       "name": "JubyPhonic",
@@ -636,7 +786,7 @@
     },
     "6xWuh7ypIYMh9BhqfHtQN1": {
       "name": "Nijigasaki High School Idol Club",
-      "count": 3
+      "count": 22
     },
     "3QaxveoTiMetZCMp1sftiu": {
       "name": "Waterparks",
@@ -648,11 +798,11 @@
     },
     "0tfFouX7e1G86zdxkzBlRB": {
       "name": "渡辺 曜 (CV.斉藤朱夏)",
-      "count": 2
+      "count": 3
     },
     "7it8CXxJEe5Rn1fSl34ugQ": {
       "name": "上原歩夢 (CV.大西亜玖璃)",
-      "count": 2
+      "count": 3
     },
     "2KO3nQQqN4LJAKQebedEHF": {
       "name": "澁谷かのん (CV.伊達さゆり)",
@@ -676,7 +826,7 @@
     },
     "2XzrQN7hxZibYdVEbl0nO6": {
       "name": "Poppin'Party",
-      "count": 5
+      "count": 6
     },
     "1cqB0cMBR5OooKEEhRbWpl": {
       "name": "Joe Kraemer",
@@ -720,7 +870,7 @@
     },
     "4n97ifZWNPLSPKC6KzfGxg": {
       "name": "Pastel*Palettes",
-      "count": 3
+      "count": 4
     },
     "48UrAAuut2mSFi2k9KmV1c": {
       "name": "コメティック",
@@ -752,7 +902,7 @@
     },
     "6mEQK9m2krja6X1cfsAjfl": {
       "name": "Ado",
-      "count": 1
+      "count": 2
     },
     "54hnRUYsDChS7pkIRHiz5P": {
       "name": "ミア・テイラー (CV.内田 秀)",
@@ -760,7 +910,7 @@
     },
     "6plej5RLgqzBFny1o6uODr": {
       "name": "高海千歌 (CV.伊波杏樹)",
-      "count": 1
+      "count": 2
     },
     "12BquJvJVg8XFRB3M90MmJ": {
       "name": "Morfonica",
@@ -772,7 +922,7 @@
     },
     "6dU7gPN2BhEPfO5QHLt7es": {
       "name": "Lorne Balfe",
-      "count": 1
+      "count": 3
     },
     "4b6Khs68thyzQrWRISZFrT": {
       "name": "Wilbert Roget, II",
@@ -792,7 +942,7 @@
     },
     "6x0uAbxmfF2engOvb8Oplu": {
       "name": "Kano",
-      "count": 1
+      "count": 2
     },
     "3eNYrVLcWfjJ9JdH9kiPJO": {
       "name": "Linked Horizon",
@@ -816,7 +966,7 @@
     },
     "0PyKHNnxTNPQDA4Ow7jRnd": {
       "name": "DiverDiva",
-      "count": 1
+      "count": 2
     },
     "0kD8IT1CzF7js2XKM9lLLa": {
       "name": "STARSET",
@@ -824,6 +974,106 @@
     },
     "2yRnjWtHzmDELwYaUiX0Yh": {
       "name": "Atarayo",
+      "count": 1
+    },
+    "7HXs8gSW7QhamzsxMqwU3j": {
+      "name": "Max Aruj",
+      "count": 1
+    },
+    "2EWj1EZDbZyvQK6X6owDsP": {
+      "name": "Alfie Godfrey",
+      "count": 1
+    },
+    "7cNNNhdJDrt3vgQjwSavNf": {
+      "name": "Memphis May Fire",
+      "count": 1
+    },
+    "1Cexar57ALO1nZIiKoIUuo": {
+      "name": "Concrete Castles",
+      "count": 1
+    },
+    "7jLw5HDBwa5H8khQmZMr4S": {
+      "name": "郭神琳(CV:星守紗凪)",
+      "count": 1
+    },
+    "0yF5feBSqKd4frxmdkft3O": {
+      "name": "桜内梨子 (CV.逢田梨香子)",
+      "count": 1
+    },
+    "3f3CYDS0i8Z0Egxp9gwD1Z": {
+      "name": "Execution Day",
+      "count": 1
+    },
+    "5vIveF4PTVZwgynLZmtkqw": {
+      "name": "白井夢結(CV:夏吉ゆうこ)",
+      "count": 1
+    },
+    "2SW5wli9uAsYHQnezGESFB": {
+      "name": "Rachie",
+      "count": 2
+    },
+    "3WIltg9gs4B949YIw2D0Yl": {
+      "name": "Miki Hoshii (CV: Akiko Hasegawa)",
+      "count": 1
+    },
+    "76b3vdXkfXuar9vWeOF0Z9": {
+      "name": "Ayumu Maihama (CV: Megumi Toda)",
+      "count": 1
+    },
+    "4O0cUPcEXzU6U510RtnM8l": {
+      "name": "Shizuka Mogami (CV: Azusa Tadokoro)",
+      "count": 1
+    },
+    "5N2Y7IgJMpGvlTKS3RAIvA": {
+      "name": "Karen Shinomiya (CV: Yui Kondo)",
+      "count": 1
+    },
+    "0V7mNNTpBiNAILcuDPVwst": {
+      "name": "Iku Nakatani (CV: Akari Harashima)",
+      "count": 1
+    },
+    "6NpkNdWFWIvQpS1GLvdQrY": {
+      "name": "アンティーカ",
+      "count": 1
+    },
+    "4RCOP50kvNoZY3UwZcZ5AC": {
+      "name": "ミリアム・ヒルデガルド・v・グロピウス(CV:高橋花林)",
+      "count": 1
+    },
+    "10vdoYkSqeOCKyaZLp6Rhb": {
+      "name": "Tsubasa Ibuki (CV: Machico)",
+      "count": 1
+    },
+    "1CLvL2z5LbARBiaOY5fVeH": {
+      "name": "Julia (CV: Aimi)",
+      "count": 2
+    },
+    "7ziIYbwnpeaMZzmmAiEMKs": {
+      "name": "Mizuki Makabe (CV: Rika Abe)",
+      "count": 1
+    },
+    "6L7wKf6aQv6A3OpiuMITqM": {
+      "name": "スリーズブーケ",
+      "count": 1
+    },
+    "0KaXjMCgk5f4maUi6vtZAw": {
+      "name": "chicAAmor",
+      "count": 1
+    },
+    "3tsSGK2yeVzdb9tqR2faOb": {
+      "name": "Sayoko Takayama (CV: Yuri Komagata)",
+      "count": 1
+    },
+    "7IFPSph621cFElVwhbhdlA": {
+      "name": "Fuka Toyokawa (CV: Rie Suegara)",
+      "count": 1
+    },
+    "1QpIAQVxfJz3DMqFfs5B4G": {
+      "name": "Chizuru Nikaido (CV: Kanako Nomura)",
+      "count": 1
+    },
+    "2p4FqHnazRucYQHyDCdBrJ": {
+      "name": "Simple Plan",
       "count": 1
     }
   }
